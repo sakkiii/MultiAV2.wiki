@@ -24,7 +24,7 @@ git clone https://github.com/sakkiii/MultiAV2.git
 ```
 6. Install MultiAV2 via pip. This automatically installs all dependency packages as well.
 ```
-cd mars
+cd MultiAV2
 sudo pip3 install -r requirements.txt 
 sudo pip3 install -e . 
 ```
