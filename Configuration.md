@@ -42,7 +42,7 @@ DOCKER_NETWORK_INTERNET_NAME=multiav-internet-bridge
 * **DOCKER_NETWORK_INTERNET**: Defines the subnet to use for the docker network with internet access. Use the CDIR notation to define the networks base address and subnet mask.
 * **DOCKER_NETWORK_INTERNET_NAME**: Defines the name of the docker network with internet access.
 ## Database Settings
-The first part of this section sets multiple configs which Mars-Server requires regardless of the used database connection  (configured later). The default options are the following:
+The first part of this section sets multiple configs which MultiAV2 requires regardless of the used database connection  (configured later). The default options are the following:
 ```
 DATABASE_PLUGIN=postgres
 DATABASE_NAME=database_name
@@ -50,7 +50,7 @@ DATABASE_USER=database_user
 DATABASE_PASSWORD=database_pwd
 DATABASE_HOST=hostname
 ```
-* **DATABASE_PLUGIN**: MARS-Server Only Support postgres
+* **DATABASE_PLUGIN**: MultiAV2 Only Support postgres
 * **DATABASE_NAME**: Database Name in postgres server
 * **DATABASE_USER**: Database username in postgres server
 * **DATABASE_PASSWORD**: Database password in postgres user
